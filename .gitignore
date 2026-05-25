@@ -1,0 +1,26 @@
+# Build outputs
+target/
+dist/
+build/
+*.class
+*.jar
+*.war
+
+# Node
+node_modules/
+.env
+.env.local
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Gradle
+.gradle/

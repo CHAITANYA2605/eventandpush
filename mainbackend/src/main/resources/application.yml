@@ -1,0 +1,44 @@
+spring:
+  application:
+    name: main-backend-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/event_engagement
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/event_engagement
+
+server:
+  port: 8080
+
+tracker:
+  trial-days: 14
+  jwt-secret: change-this-local-development-secret-at-least-32-characters
+  jwt-issuer: EngageOS
+  jwt-ttl-hours: 12
+  ingestion-service-url: http://localhost:8083
+  push-service-url: http://localhost:8082
+  clickhouse-url: http://localhost:8123
+  clickhouse-database: default
+  clickhouse-username: default
+  clickhouse-password: abcd
+  shared-operational-database: event_engagement
+  finance-analytics-database-prefix: finance_company_
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+logging:
+  level:
+    root: INFO
+    com.trackercom.mainbackend: DEBUG

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Event Engagement Dashboard</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+    <a class="brand" href="/">
+        <span class="brand-mark"></span>
+        Event Engagement
+    </a>
+    <nav aria-label="Primary">
+        <a href="#platform">Platform</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#api">API</a>
+    </nav>
+    <a class="button small" href="#trial">Start trial</a>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-copy">
+            <p class="eyebrow">Customer engagement control plane</p>
+            <h1>Event Engagement Dashboard</h1>
+            <p class="lede">Track product events, organize every customer company, invite their teams, and trigger push campaigns from one SaaS backend.</p>
+            <div class="actions">
+                <a class="button" href="#trial">Start free trial</a>
+                <a class="button ghost" href="#api">View API routes</a>
+            </div>
+        </div>
+        <div class="product-shot" aria-label="Dashboard preview">
+            <div class="metric-row">
+                <div><span>Events today</span><strong>2.4M</strong></div>
+                <div><span>Push sent</span><strong>184K</strong></div>
+                <div><span>Trial accounts</span><strong>36</strong></div>
+            </div>
+            <div class="chart">
+                <span style="height: 42%"></span>
+                <span style="height: 58%"></span>
+                <span style="height: 36%"></span>
+                <span style="height: 72%"></span>
+                <span style="height: 68%"></span>
+                <span style="height: 88%"></span>
+                <span style="height: 64%"></span>
+            </div>
+            <div class="campaign">
+                <div>
+                    <span class="status"></span>
+                    Lifecycle campaign
+                </div>
+                <strong>Ready to send</strong>
+            </div>
+        </div>
+    </section>
+
+    <section id="platform" class="band">
+        <div class="section-head">
+            <p class="eyebrow">Built for multi-company SaaS</p>
+            <h2>Separate your company from every customer tenant.</h2>
+        </div>
+        <div class="feature-grid">
+            <article>
+                <h3>Tenant management</h3>
+                <p>Create customer companies, keep each company isolated, and give them their own members, roles, API keys, trial, and subscription.</p>
+            </article>
+            <article>
+                <h3>Event tracking</h3>
+                <p>Receive event batches through the main backend and forward them to the existing ingestion service with the company ID attached.</p>
+            </article>
+            <article>
+                <h3>Push campaigns</h3>
+                <p>Draft, schedule, and send targeted push campaigns through the existing push service while storing campaign history centrally.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+        <div>
+            <p class="eyebrow">Trial to paid</p>
+            <h2>Fourteen days free, then activate a plan.</h2>
+            <p>The backend starts every company on a free trial and exposes checkout and activation hooks so Stripe, Razorpay, or another provider can be added cleanly.</p>
+        </div>
+        <div class="plans">
+            <article>
+                <h3>Starter</h3>
+                <strong>$29/mo</strong>
+                <p>100K events, 25K pushes, 5 members.</p>
+            </article>
+            <article>
+                <h3>Growth</h3>
+                <strong>$99/mo</strong>
+                <p>1M events, 250K pushes, 25 members.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="api" class="band api">
+        <div class="section-head">
+            <p class="eyebrow">Main backend routes</p>
+            <h2>Ready for SDKs and dashboards.</h2>
+        </div>
+        <pre><code>POST /api/v1/companies
+POST /api/v1/companies/{companyId}/members
+POST /api/v1/companies/{companyId}/api-keys
+POST /api/v1/events/track
+POST /api/v1/companies/{companyId}/campaigns
+POST /api/v1/billing/companies/{companyId}/checkout</code></pre>
+    </section>
+
+    <section id="trial" class="trial">
+        <h2>Start tracking your first company.</h2>
+        <p>Run the service, create a company, use its generated API key, and send events with a Bearer token.</p>
+        <a class="button" href="/health">Check service health</a>
+    </section>
+</main>
+</body>
+</html>
