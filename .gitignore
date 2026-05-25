@@ -24,3 +24,6 @@ Thumbs.db
 
 # Gradle
 .gradle/
+
+# Temp git backups from monorepo setup
+.git_bak/
