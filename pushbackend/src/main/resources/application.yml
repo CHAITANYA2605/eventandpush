@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: push-notification-service
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/event_engagement
+
+server:
+  port: 8082
+
+firebase:
+  credentials-path: classpath:firebase-service-account.json
+
+logging:
+  level:
+    root: INFO
+    com.pushservice: DEBUG

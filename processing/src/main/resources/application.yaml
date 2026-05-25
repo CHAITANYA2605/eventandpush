@@ -1,0 +1,17 @@
+server:
+  port: 8081
+
+spring:
+  mongodb:
+    host: localhost
+    port: 27017
+    database: ingestion_db
+
+processing:
+  batch-size: 500
+  poll-interval-ms: 2000
+
+logging:
+  level:
+    root: INFO
+    com.example: DEBUG

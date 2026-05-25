@@ -1,0 +1,4 @@
+# pack-refs with: peeled fully-peeled sorted 
+3905ca3ed5ac286b1b969f365d27c68801b30f78 refs/remotes/origin/feature/kafka-clickhouse-integration
+5698deb941d9d90837545d5502281b8b71222a3c refs/remotes/origin/feature/kafka-working-fully
+d60352e360ccdbe182afcebe9b6d894c5f897741 refs/remotes/origin/master

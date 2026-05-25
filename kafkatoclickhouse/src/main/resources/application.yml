@@ -1,0 +1,16 @@
+batch:
+  interval: 300
+clickhouse:
+  url: http://localhost:8123
+  database: default
+  username: default
+  password: abcd
+
+spring:
+#  datasource:
+#    url: http://localhost:8123/default
+#    username: default
+#    password: abcd
+#    database: default
+  kafka:
+    bootstrap-servers: localhost:9092
